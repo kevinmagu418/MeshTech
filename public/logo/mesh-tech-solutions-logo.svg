@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 260" role="img" aria-labelledby="title desc">
+  <title id="title">Mesh Tech Solutions</title>
+  <desc id="desc">A geometric navy M monogram with an orange paper-feed accent, alongside the Mesh Tech Solutions wordmark.</desc>
+  <g transform="translate(28 28)">
+    <path d="M18 176V34h34l55 72 55-72h34v142h-37V91l-52 67-52-67v85z" fill="#1E2D60"/>
+    <path d="M18 34h34l55 72 55-72h34" fill="none" stroke="#1E2D60" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M35 128h72l22 28h50" fill="none" stroke="#FF7A1A" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M179 156h17" fill="none" stroke="#FF7A1A" stroke-width="10" stroke-linecap="square"/>
+    <path d="M179 156v20" fill="none" stroke="#FF7A1A" stroke-width="10" stroke-linecap="square"/>
+  </g>
+  <g fill="#1E2D60">
+    <text x="270" y="132" font-family="Arial, Helvetica, sans-serif" font-size="91" font-weight="800" letter-spacing="-5">MESH</text>
+    <text x="276" y="184" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" letter-spacing="9">TECH SOLUTIONS</text>
+  </g>
+  <path d="M276 207h105" stroke="#FF7A1A" stroke-width="7" stroke-linecap="square"/>
+</svg>

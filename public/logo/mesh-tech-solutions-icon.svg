@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-labelledby="title desc">
+  <title id="title">Mesh Tech Solutions icon</title>
+  <desc id="desc">A geometric navy M monogram with an orange paper-feed accent.</desc>
+  <rect x="4" y="4" width="212" height="212" rx="34" fill="#F5F1E7"/>
+  <path d="M34 174V43h31l45 60 45-60h31v131h-34V99l-42 54-42-54v75z" fill="#1E2D60"/>
+  <path d="M49 127h61l19 24h40" fill="none" stroke="#FF7A1A" stroke-width="10" stroke-linecap="square"/>
+  <path d="M169 151v20" fill="none" stroke="#FF7A1A" stroke-width="10" stroke-linecap="square"/>
+</svg>
