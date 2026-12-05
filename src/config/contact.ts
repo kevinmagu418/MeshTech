@@ -1,9 +1,9 @@
-/** Add the verified WhatsApp Business number in international format (digits only). */
+/** Mesh Tech Solutions business contact details. WhatsApp uses international digits only. */
 export const contactConfig = {
-  whatsappPhone: '254791848319',
+  whatsappPhone: '254746382681',
   email: '',
-  telephone: '',
-  location: '',
+  telephone: '+254 746 382681',
+  location: 'Nakuru, Kenya',
   operatingHours: '',
 } as const;
 

@@ -23,7 +23,7 @@ export function SiteFooter() {
               sizes="(max-width: 560px) 180px, 196px"
             />
           </Link>
-          <p>Printers, parts and practical support for businesses across Kenya.</p>
+          <p>Based in Nakuru, Kenya. Printers, parts and practical support for businesses.</p>
         </div>
         <div className="footer-links">
           <span className="eyebrow">Explore</span>
@@ -31,13 +31,13 @@ export function SiteFooter() {
         </div>
         <div className="footer-note">
           <span className="eyebrow">Need a hand?</span>
-          <p>Tell us what you’re looking for and we’ll help you check the details.</p>
+          <p>Tell us what you need and we will help you check the details.</p>
           <a href="#contact">Talk to our team</a>
         </div>
       </div>
       <div className="wrap footer-bottom">
         <span>Mesh Tech Solutions</span>
-        <span>Kenya</span>
+        <span>Nakuru, Kenya</span>
       </div>
     </footer>
   );

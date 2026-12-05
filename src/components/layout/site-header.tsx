@@ -4,7 +4,6 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { useState } from 'react';
 import { Menu, X } from 'lucide-react';
-import { EnquiryDrawer } from '@/components/enquiry/enquiry-drawer';
 import { WhatsAppButton } from '@/components/enquiry/whatsapp-button';
 
 const links = [
@@ -28,7 +27,7 @@ export function SiteHeader() {
             width={980}
             height={260}
             priority
-            sizes="(max-width: 560px) 145px, 178px"
+            sizes="(max-width: 560px) 190px, (max-width: 1050px) 200px, 230px"
           />
         </Link>
 
@@ -37,7 +36,6 @@ export function SiteHeader() {
         </nav>
 
         <div className="header-actions">
-          <EnquiryDrawer />
           <WhatsAppButton className="header-whatsapp" message={message}>WhatsApp</WhatsAppButton>
           <button
             className="menu-toggle"

@@ -3,21 +3,23 @@ import {contactConfig, isWhatsAppConfigured} from '@/config/contact';
 
 export type EnquiryLine = {product: Product; quantity: number};
 
-function productLabel(product: Product) {
-  return product.modelNumber && !product.name.toLowerCase().includes(product.modelNumber.toLowerCase())
-    ? `${product.name} (${product.modelNumber})` : product.name;
-}
-
 export function buildEnquiryMessage(items: EnquiryLine[]) {
-  const lines = items.map(({product, quantity}, index) =>
-    `${index + 1}. ${productLabel(product)}\n   Quantity: ${quantity}`,
-  );
+  const lines = items.map(({product, quantity}, index) => {
+    const details = [product.brand, product.modelNumber]
+      .filter((detail, detailIndex, all) => detail && all.indexOf(detail) === detailIndex)
+      .join(', ');
+    return [
+      `${index + 1}. Product: ${product.name}`,
+      ...(details ? [`   Brand/Model: ${details}`] : []),
+      `   Quantity: ${quantity}`,
+    ].join('\n');
+  });
   return [
     'Hello Mesh Tech Solutions,',
     '',
     items.length ? 'I would like to enquire about the following products:' : 'I would like to enquire about your products and services.',
     ...(lines.length ? ['', ...lines, ''] : ['']),
-    'Please confirm current availability, pricing and any other relevant details.',
+    'Kindly share the current prices and availability. Thank you.',
     '',
     'Thank you.',
   ].join('\n');
@@ -29,7 +31,9 @@ export function buildWhatsAppUrl(message: string, phone = contactConfig.whatsapp
 }
 
 export function productEnquiryMessage(product: Product) {
-  return `Hello, I am interested in the ${productLabel(product)}. Please share its current price, availability and further details.`;
+  const name = product.modelNumber && !product.name.toLowerCase().includes(product.modelNumber.toLowerCase())
+    ? `${product.name} (${product.modelNumber})` : product.name;
+  return `Hello, I am interested in the ${name}. Please share its current price, availability and further details.`;
 }
 
 export {isWhatsAppConfigured};

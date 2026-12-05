@@ -27,7 +27,7 @@ const sections: {
     id: 'consumables',
     category: 'Consumable',
     title: 'Ink, toner & consumables',
-    intro: 'Tell us which printer you use and we’ll help confirm the right consumable.',
+    intro: 'Tell us which printer you use and our team will help confirm the right consumable.',
   },
 ];
 
@@ -125,7 +125,7 @@ export function ProductCatalogue() {
         );
       }) : (
         <div className="catalog-empty">
-          <p>No products match that search yet. Try another term or contact us and we’ll help you find it.</p>
+          <p>No products match that search yet. Try another term or contact us and we will help you find it.</p>
           <button className="button button-navy" onClick={() => { setQuery(''); setBrand('All brands'); setCategory('All'); setSort('Featured'); }}>
             Show all products
           </button>

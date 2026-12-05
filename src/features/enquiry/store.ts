@@ -60,9 +60,8 @@ export const enquiryStore = {
     });
   },
   setQuantity(productId: string, quantity: number) {
-    update((current) => quantity < 1
-      ? current.filter((line) => line.productId !== productId)
-      : current.map((line) => line.productId === productId ? {...line, quantity: Math.min(quantity, 99)} : line));
+    const safeQuantity = Math.max(1, Math.min(Math.floor(quantity) || 1, 99));
+    update((current) => current.map((line) => line.productId === productId ? {...line, quantity: safeQuantity} : line));
   },
   remove(productId: string) { update((current) => current.filter((line) => line.productId !== productId)); },
   clear() { update(() => []); },

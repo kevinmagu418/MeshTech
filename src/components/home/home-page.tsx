@@ -1,13 +1,14 @@
 import Image from 'next/image';
-import { ArrowDown, ArrowRight, Check, Printer, Settings2, Wrench } from 'lucide-react';
+import { ArrowDown, ArrowRight, Check, GraduationCap, Printer, Settings2, Wrench } from 'lucide-react';
 import { ProductCatalogue } from '@/components/catalog/product-catalogue';
 import { WhatsAppButton } from '@/components/enquiry/whatsapp-button';
 import { ScrollReveal } from '@/components/shared/scroll-reveal';
+import { EnquiryStepAvatar } from './enquiry-step-avatar';
 
 const categories = [
   {
     title: 'Printers',
-    copy: 'New and refurbished options from Kyocera, Ricoh and Konica Minolta.',
+    copy: 'We supply both new and refurbished printers from Kyocera, Ricoh and Konica Minolta.',
     href: '#printers',
     image: '/images/products/printers/kyocera/kycoera.jpeg',
     alt: 'Kyocera printer example',
@@ -44,6 +45,11 @@ const services = [
     title: 'Parts identification',
     copy: 'Share your printer make and model to help identify a suitable part.',
   },
+  {
+    icon: <GraduationCap aria-hidden="true" />,
+    title: 'Printer training',
+    copy: 'Help your team learn everyday printer operation and basic care.',
+  },
 ];
 
 export function HomePage() {
@@ -62,16 +68,16 @@ export function HomePage() {
         <div className="wrap hero-content">
           <div className="hero-copy">
             <span className="eyebrow">Printers, parts & support in Kenya</span>
-            <h1>Let’s keep your<br />business printing.</h1>
+            <h1>Keep your business<br />printing.</h1>
             <p>
-              Looking for a printer, a hard-to-find part or someone to service your equipment? Tell us what you need and we’ll help you work through the options.
+              Looking for a printer, a hard-to-find part or service for your equipment? Tell us what you need and our team will help you work through the options.
             </p>
             <div className="hero-actions">
               <a className="button button-orange" href="#printers">Explore products <ArrowDown size={17} /></a>
               <WhatsAppButton className="button button-light" message="Hello Mesh Tech Solutions, I would like to ask about your printers, spare parts or services.">Talk to us on WhatsApp</WhatsAppButton>
             </div>
           </div>
-          <p className="hero-note">New and refurbished printers · Parts · Service</p>
+          <p className="hero-note">New and refurbished printers, parts, and service</p>
         </div>
       </section>
 
@@ -105,8 +111,8 @@ export function HomePage() {
         <div className="wrap catalogue-intro">
           <ScrollReveal>
             <span className="eyebrow">The product range</span>
-            <h2 id="products-heading">Find what you’re looking for.</h2>
-            <p>Search by product or brand. Add items to your enquiry list and we’ll confirm details with you.</p>
+            <h2 id="products-heading">Find the right option.</h2>
+            <p>We supply both new and refurbished printers. Search by product or brand, then add items to your enquiry list so our team can confirm the details with you.</p>
           </ScrollReveal>
         </div>
         <ProductCatalogue />
@@ -118,11 +124,11 @@ export function HomePage() {
             <div className="why-intro">
               <span className="eyebrow">A straightforward way to get help</span>
               <h2>Real advice, from people who know printers.</h2>
-              <p>Tell us what you’re working with. We’ll help you check the model, part or consumable before you make a decision.</p>
+              <p>Tell us about your setup. Our team can help check the model, part or consumable before you decide.</p>
               <a className="text-link" href="#contact">Get in touch <ArrowRight size={17} /></a>
             </div>
             <div className="why-points">
-              <div><span><Check size={18} /></span><div><h3>Talk through your options</h3><p>We’ll discuss what you’re looking for and help narrow it down.</p></div></div>
+              <div><span><Check size={18} /></span><div><h3>Talk through your options</h3><p>We will discuss your needs and help narrow down the options.</p></div></div>
               <div><span><Check size={18} /></span><div><h3>Confirm the details first</h3><p>Product fit, pricing and availability are confirmed directly with our team.</p></div></div>
               <div><span><Check size={18} /></span><div><h3>Support after the search</h3><p>Ask us about maintenance, repair and ongoing printer needs.</p></div></div>
             </div>
@@ -138,7 +144,7 @@ export function HomePage() {
                 <span className="eyebrow">Printer services</span>
                 <h2>Help keeping your equipment at work.</h2>
               </div>
-              <p>Tell us what’s going on and we’ll talk you through the next step.</p>
+              <p>Ask us about maintenance, repair, parts identification and training for your printer setup.</p>
             </div>
             <div className="service-cards">
               {services.map((service) => (
@@ -149,7 +155,7 @@ export function HomePage() {
                 </article>
               ))}
             </div>
-            <WhatsAppButton className="button button-orange" message="Hello Mesh Tech Solutions, I would like to enquire about printer maintenance or repair.">Ask about printer service <ArrowRight size={17} /></WhatsAppButton>
+            <WhatsAppButton className="button button-orange" message="Hello Mesh Tech Solutions, I would like to enquire about printer maintenance, repair or training.">Ask about printer service <ArrowRight size={17} /></WhatsAppButton>
           </div>
         </section>
       </ScrollReveal>
@@ -164,9 +170,21 @@ export function HomePage() {
               </div>
             </div>
             <div className="steps-grid">
-              <div><span>1</span><h3>Choose a product</h3><p>Add one or more items to your enquiry list.</p></div>
-              <div><span>2</span><h3>Send it on WhatsApp</h3><p>Your selected items are included in a message for the team.</p></div>
-              <div><span>3</span><h3>Confirm it together</h3><p>We’ll discuss fit, price, availability and arrangements with you.</p></div>
+              <article className="step-card">
+                <div className="step-card-art"><EnquiryStepAvatar step="choose" /><span>01</span></div>
+                <h3>Choose what you need</h3>
+                <p>Add one or more printers, parts or consumables to your enquiry list.</p>
+              </article>
+              <article className="step-card">
+                <div className="step-card-art"><EnquiryStepAvatar step="message" /><span>02</span></div>
+                <h3>Send it on WhatsApp</h3>
+                <p>Your selected items are placed into a message for our team.</p>
+              </article>
+              <article className="step-card">
+                <div className="step-card-art"><EnquiryStepAvatar step="confirm" /><span>03</span></div>
+                <h3>Confirm it together</h3>
+                <p>We will discuss fit, price, availability and arrangements with you.</p>
+              </article>
             </div>
           </div>
         </section>
@@ -176,7 +194,7 @@ export function HomePage() {
         <section className="final-cta" id="contact">
           <div className="wrap final-cta-inner">
             <div>
-              <span className="eyebrow">Mesh Tech Solutions · Kenya</span>
+              <span className="eyebrow">Based in Nakuru, Kenya</span>
               <h2>Tell us what you need.</h2>
             </div>
             <div>
