@@ -20,7 +20,7 @@ export function EnquiryDrawer() {
         <span>Enquiry</span>
         <span className="enquiry-float-count" aria-live="polite" aria-atomic="true">{count}</span>
       </DialogTrigger>
-      <DialogContent className="enquiry-drawer" overlayClassName="enquiry-backdrop" showCloseButton={false}>
+      <DialogContent centered={false} className="enquiry-drawer" overlayClassName="enquiry-backdrop" showCloseButton={false}>
         <header className="drawer-heading">
           <div>
             <div className="drawer-title-row">
@@ -64,7 +64,7 @@ export function EnquiryDrawer() {
             <div className="drawer-empty-icon"><ShoppingBag size={26} aria-hidden="true" /></div>
             <h3>Your enquiry list is empty</h3>
             <p>Explore our products and add the items you&apos;d like to enquire about.</p>
-            <DialogClose render={<Link className="button button-navy" href="/#products" />}>
+            <DialogClose nativeButton={false} render={<Link className="button button-navy" href="/#products" />}>
               Browse Products <ArrowRight size={16} aria-hidden="true" />
             </DialogClose>
           </main>

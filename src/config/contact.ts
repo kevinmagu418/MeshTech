@@ -3,7 +3,7 @@ export const contactConfig = {
   whatsappPhone: '254746382681',
   email: '',
   telephone: '+254 746 382681',
-  location: 'Nakuru, Kenya',
+  location: 'Sifa Plaza, along Kenyatta Road, 2nd Floor, Room 3, Nakuru, Kenya',
   operatingHours: '',
 } as const;
 

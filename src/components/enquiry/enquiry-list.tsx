@@ -25,7 +25,7 @@ function EnquiryThumbnail({product}: {product: Product}) {
       src={product.image}
       alt={product.imageAlt}
       fill
-      sizes="82px"
+      sizes="68px"
       loading="lazy"
       onError={() => setImageFailed(true)}
     />

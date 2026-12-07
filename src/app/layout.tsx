@@ -17,7 +17,7 @@ const poppins = localFont({
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL;
 
 const description =
-  'Looking for a printer supplier in Kenya? Mesh Tech Solutions supplies new and refurbished printers, printer spare parts, consumables and printer services. Contact us to confirm models, compatibility and availability.';
+  'Mesh Tech Solutions supplies Kyocera, Ricoh and Konica Minolta bizhub printers, toner cartridges, spare parts and printer services in Nakuru, Kenya. Visit Sifa Plaza on Kenyatta Road.';
 
 const openGraphImages = siteUrl
   ? [
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     siteName: 'Mesh Tech Solutions',
     title: 'Printer Supplier in Kenya | Mesh Tech Solutions',
     description:
-      'New and refurbished printers, printer spare parts, consumables and printer services in Kenya.',
+      'Kyocera, Ricoh and Konica Minolta bizhub printers, toners, spare parts and printer services at Sifa Plaza in Nakuru, Kenya.',
     ...(openGraphImages ? { images: openGraphImages } : {}),
   },
 };

@@ -4,13 +4,6 @@ const nextConfig: NextConfig = {
   /* config options here */
   async redirects() {
     return [
-      { source: '/products', destination: '/#products', permanent: true },
-      { source: '/products/:slug*', destination: '/#products', permanent: true },
-      { source: '/printers', destination: '/#printers', permanent: true },
-      { source: '/spare-parts', destination: '/#spare-parts', permanent: true },
-      { source: '/consumables', destination: '/#consumables', permanent: true },
-      { source: '/services', destination: '/#services', permanent: true },
-      { source: '/contact', destination: '/#contact', permanent: true },
       { source: '/enquiry', destination: '/#products', permanent: true },
       { source: '/compatibility', destination: '/#products', permanent: true },
       { source: '/cart', destination: '/', permanent: true },
