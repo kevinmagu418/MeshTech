@@ -4,6 +4,7 @@ import { ProductCatalogue } from '@/components/catalog/product-catalogue';
 import { WhatsAppButton } from '@/components/enquiry/whatsapp-button';
 import { ScrollReveal } from '@/components/shared/scroll-reveal';
 import { EnquiryStepAvatar } from './enquiry-step-avatar';
+import {BusinessLocation} from '@/components/contact/business-location';
 
 const categories = [
   {
@@ -202,6 +203,7 @@ export function HomePage() {
               <WhatsAppButton className="button button-orange" message="Hello Mesh Tech Solutions, I would like to make an enquiry.">Chat with Mesh Tech</WhatsAppButton>
             </div>
           </div>
+          <div className="wrap home-location-wrap"><BusinessLocation/></div>
         </section>
       </ScrollReveal>
     </>
